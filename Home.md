@@ -5,7 +5,7 @@ The Story how ‘A Language’ became the ‘Alpha Language’
 Doc. v.1.0
 
 Scope of the document
-------------------------------
+----------------------
 
 To Introduce the modus operandi of ALang, its features and how it produces efficient or rather ‘convenient code’.
 
